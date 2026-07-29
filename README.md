@@ -8,7 +8,7 @@ Este repositório documenta a criação de um artigo técnico sobre o uso respon
 
 ## 📖 Leia o artigo
 
-### [Do Prompt ao Produto: 7 práticas para usar IA no desenvolvimento sem terceirizar o raciocínio](./ARTICLE.md)
+### [Do Prompt ao Produto: 7 práticas para usar IA no desenvolvimento sem terceirizar o raciocínio](https://github.com/Caiodalre/artigo-ia-para-devs/blob/main/ARTICLE.md)
 
 O artigo apresenta um método prático para transformar modelos generativos em parceiros de desenvolvimento, mantendo contexto, revisão humana e responsabilidade sobre o resultado.
 
